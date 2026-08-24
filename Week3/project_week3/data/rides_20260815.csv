@@ -1,0 +1,4 @@
+ride_id,driver_name,passenger_name,pickup_city,dropoff_city,fare_amount,ride_distance_km,ride_status,requested_at,completed_at,rating,payment_method
+5001,Anita Rai,Dipesh Oli,Chitwan,Bhaktapur,462.04,6.95,no_show,2024-04-01 13:03:00,,,card
+5002,Sita Tamang,Bina Ghimire,Pokhara,Kathmandu,300.00,35.15,cancelled,2024-12-23 08:44:00,,,cash
+5003,Bikash Karki,Sabina Dahal,Birgunj,Kathmandu,17.96,31.75,completed,2024-10-27 12:16:55,2024-10-27 13:26:12.960719,4.6,esewa
